@@ -1,0 +1,17 @@
+venv_eeg/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+.env
+
+# Data files
+*.fif
+*.set
+*.edf
+*.fdt
+*.vhdr
+*.vmrk
+*.eeg
