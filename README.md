@@ -12,28 +12,7 @@ The core script (`preprocess_eeg.py`) executes a series of state-of-the-art arti
 
 Additionally, visualization scripts (`compare_eeg.py`, `Visual_Diff.py`) are provided to generate topomaps and frequency-domain comparisons confirming signal clarity post-preprocessing.
 
-## 🚀 How to Run the Code
 
-### 1. Requirements
-Ensure you have the required libraries installed in your Python environment:
-```bash
-pip install numpy pandas mne matplotlib matplotlib-inline
-```
-
-### 2. Configuration
-Open `preprocess_eeg.py` and modify the `BIDS_ROOT` variable at the top of the file to point to your dataset directory (where your subjects' `.set` files are stored).
-
-### 3. Execution
-To run the automated cleaning and extraction pipeline on your data:
-```bash
-python preprocess_eeg.py
-```
-*Outputs will be saved in a new `derivatives/` folder containing the clean `.fif` files and the `.csv` tables of PSD band features.*
-
-To visualize the before and after processing topographic mappings for a specific subject:
-```bash
-python compare_eeg.py
-```
 
 ## ⚠️ Challenges Faced
 
