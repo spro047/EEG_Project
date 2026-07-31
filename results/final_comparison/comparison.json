@@ -1,0 +1,37 @@
+[
+  {
+    "Model": "Logistic Regression",
+    "CV AUC": "0.8282 +/- 0.0548",
+    "Val AUC": "N/A (CV only)",
+    "Test AUC": "N/A",
+    "Test Acc": "N/A"
+  },
+  {
+    "Model": "SVM (RBF)",
+    "CV AUC": "0.8546 +/- 0.0524",
+    "Val AUC": "N/A (CV only)",
+    "Test AUC": "N/A",
+    "Test Acc": "N/A"
+  },
+  {
+    "Model": "MLP (default)",
+    "CV AUC": "0.8919 +/- 0.0388",
+    "Val AUC": "N/A (CV only)",
+    "Test AUC": "N/A",
+    "Test Acc": "N/A"
+  },
+  {
+    "Model": "MLP (tuned)",
+    "CV AUC": "0.8808 +/- 0.0449",
+    "Val AUC": "0.8477",
+    "Test AUC": "0.8098",
+    "Test Acc": "0.8031"
+  },
+  {
+    "Model": "BiLSTM (old, leaky)",
+    "CV AUC": "0.981 (window-wise, leaking)",
+    "Val AUC": "N/A",
+    "Test AUC": "N/A",
+    "Test Acc": "N/A"
+  }
+]

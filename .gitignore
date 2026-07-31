@@ -1,4 +1,5 @@
 venv_eeg/
+venv/
 __pycache__/
 *.pyc
 *.pyo

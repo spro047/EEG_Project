@@ -1,0 +1,23 @@
+{
+  "model": "MLP (default)",
+  "input": "Full filter-bank features (380)",
+  "architecture": {
+    "hidden1": 256,
+    "hidden2": 128,
+    "dropout": 0.3
+  },
+  "hyperparams": {
+    "epochs": 30,
+    "batch_size": 64,
+    "lr": 0.001
+  },
+  "fold_aucs": [
+    0.8701649421781625,
+    0.9487771246044436,
+    0.8908266652316549,
+    0.8347544707347447,
+    0.9152020298791712
+  ],
+  "mean_auc": 0.8919450465256353,
+  "std_auc": 0.038774110060352224
+}
